@@ -374,10 +374,3 @@ also be reviewed and revoked as appropriate.
 | setfacl | Configure ACL permissions |
 | getfacl | Display ACL permissions |
 | umask | Configure default permissions |
-
-
-## Author
-
-**Michael Smith**
-[GitHub Profile](https://github.com/MichaelDeshawn)
-
