@@ -19,7 +19,7 @@ and system security in a simulated enterprise environment.
 
 ---
 
-## Business Scenario
+## Work Scenario
 
 A fictional organization consists of three departments:
 
@@ -59,23 +59,6 @@ the principle of least privilege.
 ├── TESTING.md
 └── onboard-user.sh
 ```
-
----
-
-## Requirements
-
-- Rocky Linux, RHEL, Ubuntu, or Debian
-- Disposable Linux virtual machine
-- Administrator account with sudo access
-- Bash shell
-- ACL utilities
-- Standard Linux administration utilities
-
-> This project modifies user accounts and security
-> configurations. Perform all exercises in an isolated
-> virtual machine with a recovery snapshot.
-
----
 
 ## Implementation
 
